@@ -5,8 +5,6 @@ description: "Final essay for MAE 4300 - Engineers in Society"
 technologies: [N/A]
 image: /assets/images/Hero_Mobile_737MAX.jpg
 ---
-Engineering Ethics: Lessons from the Boeing 737 MAX Crisis
-
 <h2><u>Background</u></h2>
 
 Throughout Engineers in Society, we explored the responsibilities engineers have beyond the technical aspects of their work. Most of my engineering classes focus on solving problems through calculations, experimentation, and design. However, this course helped me understand how engineering decisions are also influenced by social, economic, and ethical factors.
