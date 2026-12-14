@@ -37,4 +37,4 @@ The redesigned blades were manufactured using resin and tested in a wind tunnel 
 
 <h2><u>My Contribution</u></h2>
 
-I contributed to the experimental evaluation and interpretation of the blade's performance, including comparing experimental results with theoretical predictions and identifying limitations in the original design assumptions. I also evaluated potential improvements for a second design iteration, including modifications to blade geometry and incorporating experimentally achievable braking torque into the optimization process.
+I contributed to analyzing the experimental data and comparing the measured performance of our wind turbine with the predictions from our computational model. I also created the CAD model of our optimized blade in Fusion 360, translating the calculated chord length and pitch distributions into a three-dimensional geometry for manufacturing. Additionally, I helped identify discrepancies between the predicted and experimental results and evaluate potential improvements for a second design iteration.
